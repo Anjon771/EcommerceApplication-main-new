@@ -1,203 +1,59 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home</title>
-<link rel="stylesheet" href = "Css/bootstrap.css">
-
-<link rel="stylesheet" href="Css/w3.css">
-<link rel="stylesheet" href="Css/font.css">
-<link rel="stylesheet" href="Css/abc.css">
-
-<style>
-.w3-sidebar a {font-family: "Roboto", sans-serif}
-body,h1,h2,h3,h4,h5,h6,.w3-wide {font-family: "Montserrat", sans-serif;}
-</style>
-
-	 <style>
-	 	
-	 	 c {
-        color: black;
-        text-decoration: none;
-        background-color: #ebe9eb;
-        padding: 14px 25px;
-       font-size: larger;
-      
-        }
-	 
-        div.scrollmenu {
-          background-color: black;
-          overflow: auto;
-          white-space: nowrap;
-        }
-        
-        div.scrollmenu b {
-          display: inline-block;
-          color: black;
-          text-align: center;
-          padding: 5px;
-          text-decoration: none;
-        }
-        
-        div.scrollmenu b:hover {
-          background-color: #777;
-        }
-        
-        
-        
-
-        </style>
-        
-        <style>
-
-.mySlides {display: none;}
-img {vertical-align: middle;}
-
-/* Slideshow container */
-.slideshow-container {
-  max-width: 1000px;
-  position: relative;
-  margin: auto;
-}
-
-
-
-/* The dots/bullets/indicators */
-.dot {
-  height: 15px;
-  width: 15px;
-  margin: 0 2px;
-  background-color: #bbb;
-  border-radius: 50%;
-  display: inline-block;
-  transition: background-color 0.6s ease;
-}
-
-.active {
-  background-color: #717171;
-}
-
-/* Fading animation */
-.fade {
-  animation-name: fade;
-  animation-duration: 1.5s;
-}
-
-@keyframes fade {
-  from {opacity: .4} 
-  to {opacity: 1}
-}
-
-/* On smaller screens, decrease text size */
-@media only screen and (max-width: 300px) {
-  .text {font-size: 11px}
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two In The Morning | Stop it before it beeps</title>
+<meta name="description" content="A midnight snack shop page where you must stop the microwave one second before it beeps as you scroll.">
+<link rel="icon" href="img/noo.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Two In The Morning</a>
+  <nav aria-label="Main"><a href="#make">Wait</a><a href="#menu">Snacks</a><a href="#about">Neighbour</a><a href="#find">Cold</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Stop it at</i></span> <span><i>one second</i></span></h1>
+  <svg class="mw" viewBox="0 0 520 330" role="img" aria-label="A green microwave with noodles inside, one second left on the clock"><rect x="0" y="0" width="520" height="320" rx="34" fill="#7fe0c4"/><rect x="26" y="26" width="340" height="268" rx="22" fill="#2b1d5c"/><rect id="glh" x="44" y="44" width="304" height="232" rx="12" fill="#ffd25e"/><path d="M80 276H310" stroke="#e0a02a" stroke-width="13" stroke-linecap="round"/><g class="sp"><g transform="translate(112 74) scale(.42 .5)"><path d="M96 130H304L280 340Q278 352 264 352H136Q122 352 120 340Z" fill="#ff5a4e"/><path d="M106 210H294L286 280H114Z" fill="#fff6e3"/><path d="M130 246q18-24 36 0t36 0 36 0 34 0" stroke="#ffb31f" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M84 112H316V140H84Z" fill="#fff6e3"/><path d="M190 112Q240 60 316 84L316 112Z" fill="#ffd9a0"/></g></g><rect x="388" y="36" width="108" height="56" rx="10" fill="#2b1d5c"/><text x="442" y="76" text-anchor="middle" font-size="32" fill="#7cff9e">0:01</text><g fill="#fff6e3"><rect x="390" y="110" width="28" height="26" rx="7"/><rect x="426" y="110" width="28" height="26" rx="7"/><rect x="462" y="110" width="28" height="26" rx="7"/><rect x="390" y="144" width="28" height="26" rx="7"/><rect x="426" y="144" width="28" height="26" rx="7"/><rect x="462" y="144" width="28" height="26" rx="7"/><rect x="390" y="178" width="28" height="26" rx="7"/><rect x="426" y="178" width="28" height="26" rx="7"/><rect x="462" y="178" width="28" height="26" rx="7"/></g><rect x="390" y="222" width="104" height="62" rx="14" fill="#ff5a4e"/></svg>
+  <div class="say"><p>Six things to eat over the sink while the whole house is asleep.</p><a class="btn" href="#menu">Be quiet</a></div>
+</div></section>
 
-<div id="header"></div>
-<div id="popmodal"></div>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="kc"><rect width="600" height="600" rx="40"/></clipPath><clipPath id="wi"><rect x="84" y="164" width="304" height="232" rx="12"/></clipPath></defs><g clip-path="url(#kc)"><rect width="600" height="600" fill="#3d2b7d"/><rect x="430" y="24" width="120" height="76" rx="8" fill="#1b1140"/><path d="M516 36a26 26 0 1 0 0 48a32 32 0 0 1 0-48z" fill="#ffc83d"/><path d="M0 440H600V600H0Z" fill="#ff9ec4"/><path d="M0 440H600V464H0Z" fill="#e77fab"/><g transform="translate(40 120)"><rect x="0" y="0" width="520" height="320" rx="34" fill="#7fe0c4"/><rect x="26" y="26" width="340" height="268" rx="22" fill="#2b1d5c"/><rect id="gl" x="44" y="44" width="304" height="232" rx="12" fill="#ffd25e"/><path d="M80 276H310" stroke="#e0a02a" stroke-width="13" stroke-linecap="round"/><g id="ck" ><rect x="388" y="36" width="108" height="56" rx="10" fill="#2b1d5c"/><text x="442" y="76" text-anchor="middle" font-size="32" fill="#7cff9e" id="tm">0:30</text></g><g fill="#fff6e3"><rect x="390" y="110" width="28" height="26" rx="7"/><rect x="426" y="110" width="28" height="26" rx="7"/><rect x="462" y="110" width="28" height="26" rx="7"/><rect x="390" y="144" width="28" height="26" rx="7"/><rect x="426" y="144" width="28" height="26" rx="7"/><rect x="462" y="144" width="28" height="26" rx="7"/><rect x="390" y="178" width="28" height="26" rx="7"/><rect x="426" y="178" width="28" height="26" rx="7"/><rect x="462" y="178" width="28" height="26" rx="7"/></g><rect id="go" x="390" y="222" width="104" height="62" rx="14" fill="#ff5a4e"/></g><g clip-path="url(#wi)"><g id="nd"><g transform="translate(-84 -100) scale(.42 .52)"><path d="M96 130H304L280 340Q278 352 264 352H136Q122 352 120 340Z" fill="#ff5a4e"/><path d="M106 210H294L286 280H114Z" fill="#fff6e3"/><path d="M130 246q18-24 36 0t36 0 36 0 34 0" stroke="#ffb31f" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M84 112H316V140H84Z" fill="#fff6e3"/><path d="M190 112Q240 60 316 84L316 112Z" fill="#ffd9a0"/></g></g></g><g id="dr"><rect x="66" y="146" width="340" height="268" rx="22" fill="#4fc4a3"/><rect x="90" y="170" width="292" height="220" rx="12" fill="#2b1d5c"/></g><g id="ot"><g transform="translate(150 400) scale(.62 .5)"><path d="M96 130H304L280 340Q278 352 264 352H136Q122 352 120 340Z" fill="#ff5a4e"/><path d="M106 210H294L286 280H114Z" fill="#fff6e3"/><path d="M130 246q18-24 36 0t36 0 36 0 34 0" stroke="#ffb31f" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M84 112H316V140H84Z" fill="#fff6e3"/><path d="M190 112Q240 60 316 84L316 112Z" fill="#ffd9a0"/></g><path d="M250 400q-14-18 0-36t0-34M290 400q-14-18 0-36t0-34" stroke="#fff6e3" stroke-width="7" fill="none" stroke-linecap="round"/><g transform="translate(330 470)"><path d="M0-34H150Q166-34 166-18V30Q166 46 150 46H10L-22 22L0 8Z" fill="#fff"/><text x="82" y="20" text-anchor="middle" font-size="38" fill="#ff5a4e">Hot!</text></g></g><g id="fi"><path d="M-14 0Q-14-20 0-20T14 0V70Q60 60 70 100L80 230H-40L-46 120Q-60 80-14 90Z" fill="#c98d68"/><path d="M-48 190H86V260H-48Z" fill="#7a5cf0"/></g></g></svg></div>
+  <div><h2>Do not let it beep</h2><ol id="steps">
+    <li><h3>Press start</h3><p>The loudest button in the world.</p></li>
+    <li><h3>Wait</h3><p>Watch it go round. Do not cough.</p></li>
+    <li><h3>Zero zero one</h3><p>Now! Now! Now!</p></li>
+    <li><h3>Eat</h3><p>Burning outside. Ice in the middle. Perfect.</p></li>
+  </ol></div>
+</div></div></section>
 
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things you did not plan</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-	<div style='background-color:#ebe9eb'>
-	<br>
-	<h1 class="text-center">Home</h1>
-	<br>
-	</div>
-
-<div class="slideshow-container">
-
-<div class="mySlides">
-  <div class="numbertext"></div>
-  <img src="images/hometv.jpg" style="width:100%">
-  <div class="text"></div>
-</div>
-
-<div class="mySlides">
-  <div class="numbertext"></div>
-  <img src="images/homelaptop.jpg" style="width:100%">
-  <div class="text"></div>
-</div>
-
-<div class="mySlides">
-  <div class="numbertext"></div>
-  <img src="images/homemobile.jpg" style="width:100%">
-  <div class="text"></div>
-</div>
-
-<div class="mySlides">
-  <div class="numbertext"></div>
-  <img src="images/homewatch.jpg" style="width:100%">
-  <div class="text"></div>
-</div>
-
-</div>
-<br>
-
-<div style="text-align:center">
-  <span class="dot"></span> 
-  <span class="dot"></span> 
-  <span class="dot"></span> 
-  <span class="dot"></span> 
-</div>
-
-
-<br>
-<hr>
-
-	<br>
-	<center><h3><c>Featured Products</c></h3></center>
-	<br>
-  <center>
-    <div class = "table-responsive" >
-<div class = "scrollmenu" style="max-width: 1200px" id="items">
- 
-
-  </div>
-  </div>
-</center>
-
-<br>
-	<div id="footer" text-align: center;
-  padding: 3px;
-  background-color: DarkSalmon;
-  color: white;>
-  
-</div >
-
-
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
-integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
-integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-crossorigin="anonymous"></script>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
-
-
-
-
-
-<script src="index.js"></script>
-<script src="header.js"></script>
-<script src="footer.js"></script>
-<script src="popncatncart.js"></script>
-<script src="deletealogoutmsg.js"></script>
-<script src="deleteclogoutmsg.js"></script>
-<script src="deleteregmsg.js"></script>
-<script src="deleteshiplogoutmsg.js"></script>
-<script src="deleteordermsg.js"></script>
-<script src="pop.js"></script>
-<script src="deleteconmsg.js"></script>
-
-
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The neighbour can hear you</h2><p class="rise">There is a light on across the street. Somebody is standing in their kitchen with a spoon. You look at each other.</p><p class="rise">You both lift your spoon a little. You never talk about it in the day.</p></div>
+  <div class="pic2 rise"><img src="img/mug.webp" alt="A green mug with closed eyes" width="461" height="582" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/piz.webp" alt="A slice of pizza" width="490" height="517" loading="lazy"></div>
+  <div><h2 class="rise">Cold in the middle?</h2><p class="rise">Stir it and give it thirty more. Or stand there and eat round the edge. You will eat round the edge.</p><p class="rise"><a class="btn" href="#menu">Get noodles</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(34vw,544px)"><span style="--i:0">B</span><span style="--i:1">e</span><span style="--i:2">e</span><span style="--i:3">p</span></p><div class="wrap foot"><p>You were too slow. Everybody is awake.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your tray</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Eat it standing up</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>

@@ -1,17 +1,20 @@
-# EcommerceApplication - Javascript
+# Two In The Morning
 
-## It is a Javascript Application
-## It is an Online Electronic Shopping Application. 
-- It shows the working example of how Online Shopping Websites works.
-- Where User can register, login, logout, add product to cart, buy product. and Admin can add new products to items list and can manage the Customers.
+A midnight snack shop where a microwave counts down as you scroll. It works on phones and computers.
 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Try this Project url: https://swapnilbamble1438.github.io/EcommerceApplication/
+## Run it
 
-### Technology used in this Project: 
-Html,Css,Bootstrap,Javascript are used to build the project
+Open `index.html` in a browser. There is nothing to install.
 
-### Software And Tools Required:
-Visual Studio
+## Change it
 
-### Its a Javascript Version, for Java J2EE version see https://github.com/swapnilbamble1438/EcommerceApp
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on EcommerceApplication. The page, styles and scripts were rewritten; the pictures were drawn for this version.
